@@ -40,5 +40,13 @@ async def fuentes_fiables(ctx):
 async def como_reciclo(ctx):
     await ctx.send('aqui tienes una lista con varios elementos que producen dudas al reciclar:' +  contenedores)
 
+@bot.command()
+async def hola(ctx):
+    await ctx.send('Hola! Soy EcoBot, tu asistente para cuidar el medio ambiente. Usa los comandos $ideas, $fuentes_fiables y $como_reciclo para obtener información útil.')
 
-bot.run('mmmmmmm')
+@bot.command()
+async def adiós(ctx):
+    await ctx.send('adiós! Gracias por usar EcoBot. Recuerda siempre cuidar nuestro planeta. ¡Hasta la próxima!')
+
+
+bot.run('no me robes el token')
